@@ -21,3 +21,8 @@ Thumbs.db
 
 .vercel
 .env*
+
+# Documentación del TFI y notas de trabajo: quedan solo en la PC, no se suben
+docs/
+SEGUIMIENTO.md
+*.tmp.ts
